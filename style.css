@@ -1,0 +1,83 @@
+body {
+    font-family: sans-serif;
+    background: #f9f9f9;
+    margin: 0;
+    padding: 0;
+  }
+
+  .wrapper {
+    width: 500px;
+    margin: 50px auto;
+  }
+
+  h3 {
+    margin: 0 0 10px 0;
+    color: #333;
+  }
+
+  .slider {
+    position: relative;
+    height: 8px;
+    background: #ddd;
+    border-radius: 4px;
+    margin: 40px 0;
+  }
+
+  .slider .fill {
+    position: absolute;
+    height: 100%;
+    width: 0%;
+    border-radius: 4px;
+  }
+
+  .slider .green {
+    background: #4caf50;
+  }
+
+  .slider .blue {
+    background: #2d6cdf;
+  }
+
+  .slider .thumb {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    cursor: grab;
+    user-select: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .slider .thumb:active {
+    cursor: grabbing;
+  }
+
+  .slider .thumb span {
+    font-size: 28px;
+    pointer-events: none;
+  }
+
+  .slider .value {
+    margin-bottom: 6px;
+    background: #333;
+    color: #fff;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 4px;
+  }
+
+  .slider .ticks {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .slider .tick {
+    position: absolute;
+    width: 2px;
+    height: 12px;
+    background: #2d6cdf;
+    transform: translateX(-50%);
+  }
